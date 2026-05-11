@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>CKO Swag kit size</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css'><link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!-- Styles & Scripts -->
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+    .tab-content { display: none; }
+    .tab-content.active { display: block; }
+    .tab-btn.active { border-bottom: 4px solid #facc15; color: #facc15; }
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #030712; }
+    ::-webkit-scrollbar-thumb { background: #1f2937; border-radius: 10px; }
+    ::-webkit-scrollbar-thumb:hover { background: #374151; }
+</style>
+
+<div class="bg-gray-950 text-white font-sans antialiased min-h-screen">
+    <!-- Language Picker -->
+    <nav class="bg-black border-b border-gray-900 py-3 px-6 flex justify-end items-center space-x-4 sticky top-0 z-30">
+        <span id="selectRegion" class="text-[10px] font-bold text-gray-500 uppercase tracking-widest">Select Region:</span>
+        <select id="langPicker" onchange="changeLanguage(this.value)" class="bg-gray-900 border border-gray-700 text-xs font-bold py-1 px-2 rounded focus:outline-none focus:border-yellow-500 text-white">
+            <option value="en">English (US/UK)</option>
+            <option value="fr">Français (FR)</option>
+            <option value="es">Español (ES/LATAM)</option>
+            <option value="it">Italiano (IT)</option>
+            <option value="de">Deutsch (DE)</option>
+        </select>
+    </nav>
+
+    <header class="py-12 px-6 text-center border-b border-gray-900 bg-gray-900">
+        <h1 id="mainTitle" class="text-4xl md:text-5xl font-black tracking-tighter mb-2 italic uppercase">CKO 2027 Swag Kit</h1>
+        <p id="subTitle" class="text-yellow-500 text-xs md:text-sm font-bold tracking-[0.3em] uppercase">Use our global size guide to order your swag</p>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-12">
+        <!-- Tab Navigation -->
+        <div class="flex justify-center space-x-6 md:space-x-12 mb-12 border-b border-gray-800 sticky top-12 bg-gray-950/95 backdrop-blur-sm z-20">
+            <button id="tabFootwear" onclick="showTab('shoes')" class="tab-btn active pb-4 text-xs font-bold uppercase tracking-widest transition">Nike Shoes</button>
+            <button id="tabApparel" onclick="showTab('apparel')" class="tab-btn pb-4 text-xs font-bold uppercase tracking-widest transition">T-shirt & Hoodies</button>
+        </div>
+
+        <!-- Footwear Tab -->
+        <div id="shoes" class="tab-content active">
+            <div class="bg-gray-900 rounded-3xl overflow-hidden border border-gray-800 shadow-2xl">
+                <div class="p-6 bg-yellow-400 text-black flex justify-between items-center">
+                    <h2 class="font-black text-2xl italic uppercase tracking-tighter">Nike Footwear Range</h2>
+                    <span id="labelAdultSizing" class="text-[10px] border border-black px-2 py-1 font-bold uppercase">Adult Sizing</span>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-sm border-collapse">
+                        <thead>
+                            <tr class="bg-gray-800/50 text-gray-400 text-[10px] uppercase tracking-widest">
+                                <th class="p-4 border-b border-gray-800">US Adult</th>
+                                <th class="p-4 border-b border-gray-800">UK / Australia</th>
+                                <th class="p-4 border-b border-gray-800">EU Standard</th>
+                                <th class="p-4 border-b border-gray-800 text-yellow-400 font-black">LatAm (MX/BR)</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-800">
+                            <tr class="hover:bg-gray-800/30 transition"><td class="p-5 font-bold">5</td><td class="p-4">4</td><td class="p-4">37.5</td><td class="p-4 text-yellow-500/80"  <td class="p-5 font-bold">5</td><td class="p-4">4</td><td class="p-4">37.5</td><td class="p-4 text-yellow-500/80">35</td></tr>
+
+<tr class="hover:bg-gray-800/30 transition"><td class="p-4 font-bold">5.5</td><td class="p-4">4.5</td><td class="p-4">38</td><td class="p-4 text-yellow-500/80">35.5</td></tr>
+
+<tr class="hover:bg-gray-800/30 transition"><td class="p-4 font-bold">6</td><td class="p-4">5</td><td class="p-4">38.5</td><td class="p-4 text-yellow-500/80">36</td></tr>
+
+<tr class="hover:bg-gray-800/30 transition"><td class="p-4 font-bold">6.5</td><td class="p-4">5.5</td><td class="p-4">39</td><td class="p-4 text-yellow-500/80">36.5</td></tr>
+
+<tr class="hover:bg-gray-800/30 transition"><td class="p-4 font-bold">7</td><td class="p-4">6</td><td class="p-4">39.5</td><td class="p-4 text-yellow-500/80">37</td></tr>
+
+<tr class="hover:bg-gray-800/30 transition"><td class="p-4 font-bold">7.5</td><td class="p-4">6.5</td><td class="p-4">40</td><td class="p-4 text-yellow-500/80">37.5</td></tr>
+
+<tr class="hover:bg-gray-800/30 transition"><td class="p-4 font-bold">8</td><td class="p-4">6.5</td><td class="p-4">40</td><td class="p-4 text-yellow-500/80">37.5</td></tr>
+
+<tr class="hover:bg-gray-800/30 transition"><td class="p-4 font-bold">8.5</td><td class="p-4">7.5</td><td class="p-4">41</td><td class="p-4 text-yellow-500/80">38</td></tr>
+
+<tr class="hover:bg-gray-800/30 transition"><td class="p-4 font-bold">9</td><td class="p-4">8</td><td class="p-4">42</td><td class="p-4 text-yellow-500/80">39</td></tr>
+
+<tr class="hover:bg-gray-800/30 transition"><td class="p-4 font-bold">9.5</td><td class="p-4">8.5</td><td class="p-4">42.5</td><td class="p-4 text-yellow-500/80">39.5</td></tr>
+
+<tr class="hover:bg-gray-800/30 transition"><td class="p-4 font-bold">10</td><td class="p-4">9</td><td class="p-4">43</td><td class="p-4 text-yellow-500/80">40</td></tr>
+
+<tr class="hover:bg-gray-800/30 transition"><td class="p-4 font-bold">10.5</td><td class="p-4">9.5</td><td class="p-4">44</td><td class="p-4 text-yellow-500/80">40.5</td></tr>
+
+<tr class="hover:bg-gray-800/30 transition"><td class="p-4 font-bold">11</td><td class="p-4">10</td><td class="p-4">44.5</td><td class="p-4 text-yellow-500/80">41</td></tr>
+
+<tr class="hover:bg-gray-800/30 transition"><td class="p-4 font-bold">11.5</td><td class="p-4">10.5</td><td class="p-4">45</td><td class="p-4 text-yellow-500/80">41.5</td></tr>
+
+<tr class="hover:bg-gray-800/30 transition"><td class="p-4 font-bold">12</td><td class="p-4">11</td><td class="p-4">46</td><td class="p-4 text-yellow-500/80">42</td></tr>
+
+<tr class="hover:bg-gray-800/30 transition"><td class="p-4 font-bold">12.5</td><td class="p-4">11.5</td><td class="p-4">46.5</td><td class="p-4 text-yellow-500/80">42.5</td></tr>
+
+<tr class="hover:bg-gray-800/30 transition"><td class="p-4 font-bold">13</td><td class="p-4">12</td><td class="p-4">47</td><td class="p-4 text-yellow-500/80">43</td></tr>
+
+<tr class="hover:bg-gray-800/30 transition"><td class="p-4 font-bold">14</td><td class="p-4">13</td><td class="p-4">48.5</td><td class="p-4 text-yellow-500/80">44</td></tr>
+
+<tr class="hover:bg-gray-800/30 transition"><td class="p-4 font-bold">15</td><td class="p-4">14</td><td class="p-4">49.5</td><td class="p-4 text-yellow-500/80">45</td></tr>
+
+<tr class="hover:bg-gray-800/30 transition"><td class="p-4 font-bold">16</td><td class="p-4">15</td><td class="p-4">51</td><td class="p-4 text-yellow-500/80">46</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
+                <div class="bg-gray-900 border border-gray-800 p-8 rounded-3xl">
+                    <h4 id="titleAccuracy" class="font-black text-lg mb-4 text-white uppercase italic">Fit Accuracy</h4>
+                    <p id="textAccuracy" class="text-sm text-gray-400 leading-relaxed">To accurately choose your <strong>Nike shoes</strong>, we recommend choosing 0.5 size down from your normal Nike size.</p>
+                </div>
+                <div class="bg-gray-900 border border-gray-800 p-8 rounded-3xl">
+                    <h4 id="titleProTip" class="font-black text-lg mb-4 text-white uppercase italic">Pro-tip</h4>
+                    <p id="textProTip" class="text-sm text-gray-400 leading-relaxed">If you have <strong>wide feet</strong>, your normal Nike size will likely provide the perfect amount of width.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Apparel Tab -->
+        <div id="apparel" class="tab-content">
+            <div class="space-y-12">
+                <div class="bg-gray-900 rounded-3xl overflow-hidden border border-gray-800 shadow-2xl">
+                    <div class="p-6 bg-white text-black flex justify-between items-center">
+                        <div>
+                            <h2 class="font-black text-2xl italic uppercase tracking-tighter">Next Level Apparel</h2>
+                            <p id="subNextLevel" class="text-[9px] font-bold uppercase tracking-widest opacity-70">Unisex Premium Tee Fit</p>
+                        </div>
+                        <span id="badgeSlim" class="text-[10px] bg-black text-white px-3 py-1 font-bold uppercase italic">Slim Fit</span>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left text-sm border-collapse">
+                            <thead>
+                                <tr class="bg-gray-800/50 text-gray-400 text-[10px] uppercase tracking-widest">
+                                    <th class="p-4 border-b border-gray-800">Next Level US</th>
+                                    <th id="thChest" class="p-4 border-b border-gray-800 text-yellow-400">Chest Flat (cm)</th>
+                                    <th class="p-4 border-b border-gray-800">UK & AU</th>
+                                    <th class="p-4 border-b border-gray-800">EU Size</th>
+                                    <th class="p-4 border-b border-gray-800">LatAm</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-800">
+                                <tr class="hover:bg-gray-800/30 transition"><td class="p-4 font-bold text-yellow-500">M</td><td class="p-4">52.1 cm</td><td class="p-4 text-gray-400 text-xs">M: M / W: 12</td><td class="p-4">48 – 50</td><td class="p-4">M / M</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Footer Text Sections -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-gray-900 border border-gray-800 p-8 rounded-3xl">
+                        <h4 id="titleTolerance" class="font-black text-lg mb-4 text-white uppercase italic">Tolerance Policy</h4>
+                        <p id="textTolerance" class="text-sm text-gray-400 leading-relaxed">Manufacturing tolerances of <strong>+/- 2cm</strong> are standard.</p>
+                    </div>
+                    <div class="bg-gray-900 border border-gray-800 p-8 rounded-3xl">
+                        <h4 id="titleAdvice" class="font-black text-lg mb-4 text-white uppercase italic">Fit Advice</h4>
+                        <p id="textAdvice" class="text-sm text-gray-400 leading-relaxed"><strong>Next Level</strong> is a slim retail fit; size up for a looser feel.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="text-center py-16 border-t border-gray-900 text-gray-600 text-[10px] tracking-[0.4em] uppercase">
+        <span id="footerText">Axon Company Kick Off • London, UK • 2027</span>
+    </footer>
+</div>
+
+<script>
+    const translations = {
+        en: {
+            mainTitle: "CKO 2027 Swag Kit",
+            subTitle: "Use our global size guide to order your swag",
+            tabFootwear: "Nike Shoes",
+            tabApparel: "T-shirt & Hoodies",
+            labelAdultSizing: "Adult Sizing",
+            thChest: "Chest Flat (cm)",
+            titleAccuracy: "Fit Accuracy",
+            textAccuracy: "To accurately choose your Nike shoes, we recommend choosing 0.5 size down from your normal Nike size.",
+            titleProTip: "Pro-tip",
+            textProTip: "If you have wide feet, your normal Nike size will likely provide the perfect amount of width.",
+            subNextLevel: "Unisex Premium Tee Fit",
+            badgeSlim: "Slim Fit",
+            subPeterMillar: "UNISEX Hoodies",
+            badgeClassic: "Classic Fit",
+            titleTolerance: "Tolerance Policy",
+            textTolerance: "Manufacturing tolerances of +/- 2cm are standard.",
+            titleAdvice: "Fit Advice",
+            textAdvice: "Next Level is a slim retail fit; size up if you prefer a looser feel.",
+            footerText: "Axon Company Kick Off • London, UK • 2027"
+        },
+        fr: {
+            mainTitle: "Kit de Swag CKO 2027",
+            subTitle: "Guide des tailles mondial pour commander vos articles",
+            tabFootwear: "Chaussures Nike",
+            tabApparel: "T-shirts & Hoodies",
+            labelAdultSizing: "Tailles Adultes",
+            thChest: "Poitrine à plat (cm)",
+            titleAccuracy: "Précision de l'ajustement",
+            textAccuracy: "Nous recommandons une demi-taille en dessous de votre taille habituelle.",
+            titleProTip: "Conseil de pro",
+            textProTip: "Si vous avez les pieds larges, votre taille habituelle Nike sera parfaite.",
+            subNextLevel: "Coupe Tee-shirt Premium Unisexe",
+            badgeSlim: "Coupe Ajustée",
+            subPeterMillar: "Sweats à Capuche UNISEXE",
+            badgeClassic: "Coupe Classique",
+            titleTolerance: "Tolérance de fabrication",
+            textTolerance: "Des tolérances de +/- 2 cm sont standard.",
+            titleAdvice: "Conseil de coupe",
+            textAdvice: "Next Level est une coupe cintrée ; prenez une taille au-dessus.",
+            footerText: "Axon Company Kick Off • Londres, RU • 2027"
+        },
+        es: {
+            mainTitle: "Kit de Regalos CKO 2027",
+            subTitle: "Usa nuestra guía de tallas global para pedir tu swag",
+            tabFootwear: "Calzado Nike",
+            tabApparel: "Camisetas y Sudaderas",
+            labelAdultSizing: "Tallaje de Adultos",
+            thChest: "Pecho Plano (cm)",
+            titleAccuracy: "Precisión de Talla",
+            textAccuracy: "Recomendamos elegir media talla menos de tu talla habitual.",
+            titleProTip: "Consejo Pro",
+            textProTip: "Si tienes pies anchos, tu talla habitual será perfecta.",
+            subNextLevel: "Ajuste Camiseta Premium Unisex",
+            badgeSlim: "Corte Entallado",
+            subPeterMillar: "Sudaderas UNISEX",
+            badgeClassic: "Corte Clásico",
+            titleTolerance: "Política de Tolerancia",
+            textTolerance: "Las tolerancias de fabricación de +/- 2 cm son estándar.",
+            titleAdvice: "Consejo de Ajuste",
+            textAdvice: "Next Level es un ajuste entallado; elija una talla más para holgura.",
+            footerText: "Axon Company Kick Off • Londres, Reino Unido • 2027"
+        },
+        it: {
+            mainTitle: "Kit Swag CKO 2027",
+            subTitle: "Usa la nostra guida alle taglie globale per ordinare il tuo swag",
+            tabFootwear: "Calzature Nike",
+            tabApparel: "T-shirt e Felpe",
+            labelAdultSizing: "Taglie Adulti",
+            thChest: "Torace Piatto (cm)",
+            titleAccuracy: "Precisione della Taglia",
+            textAccuracy: "Ti consigliamo di scegliere mezza taglia in meno rispetto alla tua solita taglia Nike.",
+            titleProTip: "Consiglio da Pro",
+            textProTip: "Se hai la pianta del piede larga, la tua solita taglia Nike sarà perfetta.",
+            subNextLevel: "Vestibilità T-shirt Premium Unisex",
+            badgeSlim: "Taglio Slim",
+            subPeterMillar: "Felpe UNISEX",
+            badgeClassic: "Taglio Classico",
+            titleTolerance: "Politica di Tolleranza",
+            textTolerance: "Le tolleranze di produzione di +/- 2 cm sono standard.",
+            titleAdvice: "Consigli sulla Vestibilità",
+            textAdvice: "Next Level ha una vestibilità slim; scegli una taglia in più per comodità.",
+            footerText: "Axon Company Kick Off • Londra, Regno Unito • 2027"
+        },
+        de: {
+            mainTitle: "CKO 2027 Swag-Kit",
+            subTitle: "Nutze unseren globalen Größenberater",
+            tabFootwear: "Nike Schuhe",
+            tabApparel: "T-Shirts & Hoodies",
+            labelAdultSizing: "Erwachsenengrößen",
+            thChest: "Brustweite flach (cm)",
+            titleAccuracy: "Passgenauigkeit",
+            textAccuracy: "Wir empfehlen, eine halbe Nummer kleiner als normal zu wählen.",
+            titleProTip: "Profi-Tipp",
+            textProTip: "Bei breiten Füßen bietet die normale Größe die ideale Passform.",
+            subNextLevel: "Unisex Premium Tee Passform",
+            badgeSlim: "Slim Fit",
+            subPeterMillar: "UNISEX Hoodies",
+            badgeClassic: "Classic Fit",
+            titleTolerance: "Toleranzgrenzen",
+            textTolerance: "Produktionstoleranzen von +/- 2 cm sind Standard.",
+            titleAdvice: "Passform-Hinweis",
+            textAdvice: "Next Level ist schmal geschnitten; für lockeren Sitz eine Nummer größer wählen.",
+            footerText: "Axon Company Kick Off • London, GB • 2027"
+        }
+    };
+
+    function changeLanguage(lang) {
+        const t = translations[lang];
+        if (!t) return;
+
+        // IDs of elements to update
+        const fields = [
+            'mainTitle', 'subTitle', 'tabFootwear', 'tabApparel', 
+            'labelAdultSizing', 'thChest', 'titleAccuracy', 'textAccuracy', 
+            'titleProTip', 'textProTip', 'subNextLevel', 'badgeSlim', 
+            'titleTolerance', 'textTolerance', 'titleAdvice', 'textAdvice', 'footerText'
+        ];
+
+        fields.forEach(field => {
+            const el = document.getElementById(field);
+            if (el) el.innerText = t[field];
+        });
+    }
+
+    function showTab(tabId) {
+        document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
+        document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+        document.getElementById(tabId).classList.add('active');
+        if (event && event.currentTarget) {
+            event.currentTarget.classList.add('active');
+        }
+    }
+</script>
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/mocha/11.7.2/mocha.min.js'></script>
+<script src='https://cdnjs.cloudflare.com/ajax/libs/jasmine/5.11.0/jasmine.min.js'></script>
+<script src='https://cdnjs.cloudflare.com/ajax/libs/babel-core/6.1.19/browser.min.js'></script>
+<script src='https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.28.4/babel.min.js'></script>
+<script src='https://cdnjs.cloudflare.com/ajax/libs/inferno/9.0.4/inferno.min.js'></script>
+  </body>
+  
+</html>
